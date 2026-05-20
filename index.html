@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dev Kumar - Embedded Software Engineer focused on C++17, Linux, autonomous machine software, CAN/Ethernet, ROS/ROS2, SIL/HIL testing, and real-time systems."
+    />
+    <title>Dev Kumar | Embedded Software Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Dev Kumar home">
+          <span class="brand-mark">DK</span>
+          <span>Dev Kumar</span>
+        </a>
+        <nav class="nav-links">
+          <a href="#experience">Experience</a>
+          <a href="#autonomy">Autonomy</a>
+          <a href="#projects">Projects</a>
+          <a href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+        </nav>
+      </header>
+
+      <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+          <img
+            class="hero-art"
+            src="assets/autonomous-machine-hero.png"
+            alt="Abstract autonomous heavy-equipment platform with sensor beams, embedded controllers, telemetry panels, and real-time machine-control paths"
+          />
+          <div class="hero-shade"></div>
+          <div class="hero-content">
+            <p class="eyebrow">Embedded Software Engineer</p>
+            <h1 id="hero-title">Real-time embedded software for autonomous machine systems.</h1>
+            <p class="hero-copy">
+              I build C++ and Linux systems where sensors, actuators, timing, safety, and field reliability all meet: device drivers, low-latency services, simulation harnesses, and production-ready autonomy pipelines.
+            </p>
+            <div class="dynamic-line" aria-live="polite">
+              <span>Current focus:</span>
+              <strong id="typed-signal">sensor-to-control pipelines</strong>
+            </div>
+            <div class="hero-actions">
+              <a class="primary-action" href="#projects">Explore Work</a>
+              <a class="secondary-action" href="mailto:devkumar.dklv@gmail.com">devkumar.dklv@gmail.com</a>
+            </div>
+          </div>
+          <div class="hero-metrics" aria-label="Selected embedded software metrics">
+            <article>
+              <strong data-count="8">8</strong>
+              <span>years building software systems</span>
+            </article>
+            <article>
+              <strong data-count="50">50</strong>
+              <span>ms tail-latency target unlocked</span>
+            </article>
+            <article>
+              <strong data-count="35">35</strong>
+              <span>% control-loop jitter reduction</span>
+            </article>
+            <article>
+              <strong data-count="99.9">99.9</strong>
+              <span>uptime on manufacturing line</span>
+            </article>
+          </div>
+        </section>
+
+        <section class="section signal-section reveal" aria-labelledby="signal-title">
+          <div class="section-heading">
+            <p class="eyebrow">Engineering Shape</p>
+            <h2 id="signal-title">Machine software that holds up outside the lab.</h2>
+          </div>
+          <div class="signal-grid">
+            <article>
+              <span>01</span>
+              <h3>Real-Time C++</h3>
+              <p>C++17, multithreading, lock-free data structures, memory pools, RAII, move semantics, low-latency services, and deterministic hot paths.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Embedded Linux</h3>
+              <p>Device drivers, kernel internals, IPC, CAN, Ethernet, GDB, Valgrind, perf, datasheets, schematics, and production diagnostics.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Autonomy Pipelines</h3>
+              <p>ROS/ROS2 concepts, LiDAR/radar/camera streams, perception, localization, mapping, planning, control, and sensor-data flow.</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h3>Validation Loop</h3>
+              <p>SIL/HIL simulation, GTest, AddressSanitizer, CI/CD, field debugging, code reviews, TDD, and regression evidence.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section autonomy-section reveal" id="autonomy" aria-labelledby="autonomy-title">
+          <div class="section-heading compact">
+            <p class="eyebrow">System Diagram</p>
+            <h2 id="autonomy-title">An autonomy software path from sensor stream to machine action.</h2>
+          </div>
+          <div class="autonomy-diagram" role="img" aria-label="Diagram showing sensors, embedded Linux, perception, planning, control, actuators, and HIL feedback">
+            <div class="diagram-node node-a">
+              <span>Sensors</span>
+              <strong>LiDAR, radar, camera</strong>
+            </div>
+            <div class="diagram-node node-b">
+              <span>Embedded Linux</span>
+              <strong>Drivers, CAN, Ethernet</strong>
+            </div>
+            <div class="diagram-node node-c">
+              <span>Perception</span>
+              <strong>Fusion, map, localize</strong>
+            </div>
+            <div class="diagram-node node-d">
+              <span>Planning</span>
+              <strong>Trajectory, constraints</strong>
+            </div>
+            <div class="diagram-node node-e">
+              <span>Control</span>
+              <strong>C++ loop, actuators</strong>
+            </div>
+            <div class="diagram-node node-f">
+              <span>Validation</span>
+              <strong>SIL, HIL, field traces</strong>
+            </div>
+            <svg class="diagram-lines" viewBox="0 0 1000 520" aria-hidden="true" focusable="false">
+              <path class="flow flow-amber" d="M110 145 C250 82 345 126 452 210 C555 292 670 220 825 120" />
+              <path class="flow flow-cyan" d="M140 360 C280 435 455 420 585 315 C690 235 790 300 895 400" />
+              <path class="flow flow-green" d="M805 415 C640 492 390 470 255 355 C145 262 150 170 250 110" />
+            </svg>
+          </div>
+        </section>
+
+        <section class="section experience-section reveal" id="experience" aria-labelledby="experience-title">
+          <div class="section-heading">
+            <p class="eyebrow">Experience</p>
+            <h2 id="experience-title">Production work across embedded Linux, real-time C++, and field-ready systems.</h2>
+          </div>
+          <div class="timeline">
+            <article class="experience-card">
+              <div class="experience-meta">
+                <h3>Sprouts AI</h3>
+                <p>Software Engineer</p>
+                <span>Chicago, IL | Mar 2025 - Present</span>
+              </div>
+              <ul>
+                <li>Re-engineered core backend modules in C++17 leveraging multithreading and lock-free data structures, cutting request latency by 38% and unlocking sub-50ms tail latency for high-traffic production endpoints on Linux.</li>
+                <li>Designed a cross-language C++/Python interoperability layer with zero-copy bindings, eliminating serialization bottlenecks and reducing memory footprint by 30% across production services.</li>
+                <li>Established C++ coding standards, design patterns, and CI/CD pipelines (GitHub Actions, GTest, AddressSanitizer) adopted team-wide, hardening production quality and accelerating release cadence 2x.</li>
+                <li>Mentored 3 mid-level engineers on modern C++, concurrent programming, and performance profiling (perf, Valgrind), raising team velocity and reducing on-call incident resolution time by 40%.</li>
+              </ul>
+            </article>
+            <article class="experience-card">
+              <div class="experience-meta">
+                <h3>Resilience Inc</h3>
+                <p>Software Engineer</p>
+                <span>Chicago, IL | Aug 2023 - Mar 2025</span>
+              </div>
+              <ul>
+                <li>Built high-performance C++17 backend components for a real-time platform handling 10K+ concurrent requests, improving p99 latency by 22% through custom thread-pool scheduling and memory pool allocators.</li>
+                <li>Refactored legacy modules into modern C++ (smart pointers, move semantics, RAII), eliminating 80% of memory leaks flagged by AddressSanitizer/Valgrind and stabilizing high-traffic services in production.</li>
+                <li>Implemented C++ profiling, benchmarking, and root-cause debugging tools across simulation, integration, and field environments on Linux, cutting average request latency 15% and incident recurrence 40%.</li>
+              </ul>
+            </article>
+            <article class="experience-card">
+              <div class="experience-meta">
+                <h3>Tata Steel</h3>
+                <p>Software Engineer</p>
+                <span>Apr 2018 - Aug 2023</span>
+              </div>
+              <ul>
+                <li>Programmed and maintained low-level C++ device drivers integrating industrial machines, sensors, and actuators with central monitoring systems over Ethernet and CAN, achieving 99.9% uptime on the manufacturing line.</li>
+                <li>Optimized real-time C++ services on embedded Linux via tuned data structures, multi-threaded scheduling, and HIL-style test harnesses streaming sensor data, cutting control-loop jitter 35% and MTTR 50%.</li>
+                <li>Led 8 engineers through embedded firmware upgrades; reviewed schematics and component datasheets, established design patterns, and mentored juniors via agile sprint planning and code reviews.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="section craft-section reveal" aria-labelledby="craft-title">
+          <div class="section-heading compact">
+            <p class="eyebrow">Build Habit</p>
+            <h2 id="craft-title">I like work where code has to earn trust in motion.</h2>
+          </div>
+          <div class="craft-grid">
+            <article>
+              <h3>Start with the machine</h3>
+              <p>Read sensor behavior, bus constraints, timing budgets, and failure modes before choosing the software boundary.</p>
+            </article>
+            <article>
+              <h3>Prove the loop</h3>
+              <p>Use benchmarks, HIL-style harnesses, traces, and sanitizer evidence to make performance claims real.</p>
+            </article>
+            <article>
+              <h3>Leave it operable</h3>
+              <p>Turn debugging knowledge into tests, dashboards, code-review patterns, and notes the next engineer can trust.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section projects-section reveal" id="projects" aria-labelledby="projects-title">
+          <div class="section-heading">
+            <p class="eyebrow">Selected Work</p>
+            <h2 id="projects-title">Embedded, systems, AI, and product work with links.</h2>
+          </div>
+          <div class="filter-bar" aria-label="Project filters">
+            <button class="filter-button active" type="button" data-filter="all">All</button>
+            <button class="filter-button" type="button" data-filter="embedded">Embedded</button>
+            <button class="filter-button" type="button" data-filter="systems">Systems</button>
+            <button class="filter-button" type="button" data-filter="ai">AI</button>
+            <button class="filter-button" type="button" data-filter="product">Product</button>
+          </div>
+          <div class="project-grid">
+            <article class="project-card" data-tags="embedded systems">
+              <span>Low-Latency C++</span>
+              <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+              <p>Production-grade low-latency C++ feed handler parsing multicast UDP and reconstructing order books with microsecond tick-to-book latency.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source</a>
+              </div>
+            </article>
+            <article class="project-card" data-tags="embedded systems">
+              <span>Linux Kernel</span>
+              <h3>Character Device Driver</h3>
+              <p>Linux kernel-mode character driver with ioctl interface, semaphores, kernel timers, proc-fs debugging, IPC, and synchronization.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source</a>
+              </div>
+            </article>
+            <article class="project-card" data-tags="embedded systems">
+              <span>Operating Systems</span>
+              <h3>EXPOS</h3>
+              <p>Toy OS from scratch with scheduler, memory manager, syscalls, exception/interrupt handlers, disk I/O, processes, and semaphores.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source</a>
+              </div>
+            </article>
+            <article class="project-card" data-tags="embedded systems">
+              <span>RTL Design</span>
+              <h3>16-Bit RISC Processor</h3>
+              <p>Verilog RTL for a 16-bit RISC CPU covering ISA, datapath, control unit, and hardware/software co-design fundamentals.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source</a>
+              </div>
+            </article>
+            <article class="project-card" data-tags="ai product">
+              <span>Agentic RAG</span>
+              <h3>AskMyStore</h3>
+              <p>Agentic RAG assistant with LangChain tool-calling, vector retrieval, grounded answers, and a deployed product experience.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+            <article class="project-card" data-tags="product">
+              <span>Hiring Platform</span>
+              <h3>HireLoop</h3>
+              <p>Recruiting workflow platform focused on structured matching, service delivery, and database-backed product operations.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/hireloop" target="_blank" rel="noreferrer">Source</a>
+              </div>
+            </article>
+            <article class="project-card" data-tags="ai product">
+              <span>Trading Insights</span>
+              <h3>TradeSentinel</h3>
+              <p>Agentic AI trading insights with multi-step reasoning, tool-style integrations, and a live deployed interface.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+            <article class="project-card" data-tags="ai">
+              <span>LLM Tooling</span>
+              <h3>LangChain Chat with Search</h3>
+              <p>LangChain agent with web-search tool-calling, retrieval-adjacent reasoning, and response-quality evaluation patterns.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source</a>
+              </div>
+            </article>
+            <article class="project-card" data-tags="systems">
+              <span>Streaming ETL</span>
+              <h3>Real-time Stock Market Analysis Pipeline</h3>
+              <p>Kafka, Python, PostgreSQL, and ETL architecture for ingesting real-time market signals and shaping analytics-ready data.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source</a>
+              </div>
+            </article>
+            <article class="project-card" data-tags="product">
+              <span>Application</span>
+              <h3>STRANGERS</h3>
+              <p>Full-stack application work demonstrating interface flow, product construction, and practical implementation decisions.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source</a>
+              </div>
+            </article>
+            <article class="project-card" data-tags="ai">
+              <span>IEEE Research</span>
+              <h3>Movie Recommendation Systems Study</h3>
+              <p>Collaborative, content-based, and hybrid recommendation-system research with improved error functions.</p>
+              <div class="project-links">
+                <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+                <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+              </div>
+            </article>
+            <article class="project-card" data-tags="product">
+              <span>iOS</span>
+              <h3>Pitch Perfect</h3>
+              <p>iOS audio app project demonstrating mobile app fundamentals, media handling, and polished product behavior.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section credentials-section reveal" aria-labelledby="credentials-title">
+          <div class="section-heading compact">
+            <p class="eyebrow">Credentials</p>
+            <h2 id="credentials-title">Computer science, architecture, and published ML foundations.</h2>
+          </div>
+          <div class="credential-grid">
+            <article>
+              <span>Graduate</span>
+              <h3>Illinois Institute of Technology</h3>
+              <p>M.S., Computer Science</p>
+            </article>
+            <article>
+              <span>Undergraduate</span>
+              <h3>National Institute of Technology Calicut</h3>
+              <p>B.Tech, Computer Science</p>
+            </article>
+            <article>
+              <span>Publication</span>
+              <h3>IEEE</h3>
+              <p>A Comparative Study of Movie Recommendation Systems.</p>
+            </article>
+            <article>
+              <span>Profiles</span>
+              <h3>Code + Algorithms</h3>
+              <p><a href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a> and <a href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a></p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
